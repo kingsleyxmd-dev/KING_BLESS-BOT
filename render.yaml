@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: king-bless-bot
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: BOT_NAME
+        value: KING_BLESS BOT
+      - key: DEVELOPER
+        value: KINGSLEY-XMD TECH
+      - key: OWNER_NUMBER
+        value: "233535502036"
+      - key: PAIRING_NUMBER
+        value: "233535502036"
+      - key: PREFIX
+        value: "."
+      - key: MODE
+        value: public
+      - key: TZ
+        value: Africa/Accra
+      - key: AUTO_CHATBOT
+        value: "true"
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+      - key: GROQ_API_KEY
+        sync: false
+      - key: SESSION_DATA
+        value: ""
