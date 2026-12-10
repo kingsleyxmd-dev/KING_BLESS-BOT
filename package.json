@@ -1,0 +1,18 @@
+{
+  "name": "king-bless-bot",
+  "version": "1.0.0",
+  "description": "KING_BLESS BOT - light-weight Baileys WhatsApp bot with Groq AI, by KINGSLEY-XMD TECH",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "pino": "^9.5.0"
+  },
+  "author": "KINGSLEY-XMD TECH",
+  "license": "MIT"
+}
